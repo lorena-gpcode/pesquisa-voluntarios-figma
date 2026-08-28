@@ -14,4 +14,5 @@ Interface e protótipo de alta fidelidade para o aplicativo mobile **Music & Min
 * **Check-in Emocional:** Registro diário do estado de espírito do usuário (*Feliz*, *Ansioso*, *Agitado*, *Triste*, *Depressivo*, *Com raiva*, *Com medo*).
 * **Playlist Terapêutica (Player):** Recomendação de faixas e frequências binaurais acopladas a metadados de saúde (ex: 432 Hz, 528 Hz, 396 Hz) e controles de reprodução em tempo real.
 
-## LINK : https://www.figma.com/design/0zrRMnfqRcEANeUbb0ywDF/Untitled?node-id=0-1&m=dev&t=WjgEGOkbIfq5jFiP-1
+## Link do projeto figma: 
+https://www.figma.com/design/0zrRMnfqRcEANeUbb0ywDF/Untitled?node-id=0-1&m=dev&t=WjgEGOkbIfq5jFiP-1
